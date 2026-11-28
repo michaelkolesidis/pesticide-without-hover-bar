@@ -4,52 +4,52 @@
 
 <a href="https://chromewebstore.google.com/detail/pesticide-without-hover-b/ibaidbcedfbojihflojeekadmebnlbpb"><img src="./images/chrome-store.png"></a>
 
-**Pesticide** is a Chrome extension designed to help you visualize the layout and structure of any webpage by outlining every HTML element. It’s a powerful tool for debugging CSS and understanding how elements are nested on the page.
+**Pesticide** is a Chrome extension that helps you visualize the layout and structure of a webpage by outlining its HTML elements. It is a simple but powerful tool for debugging CSS and understanding how elements are nested.
 
-When activated, Pesticide injects custom CSS into the current tab, applying colored outlines to all elements based on their type. This makes it easy to identify spacing, nesting, and potential layout issues at a glance.
+When activated, Pesticide injects a stylesheet into the current tab, adding colored outlines to different HTML elements. This makes it easy to identify spacing, nesting, and potential layout issues at a glance. To remove the outlines, simply click the extension icon again.
 
 ## Features
 
-✅ One-click toggle to enable or disable visual outlines without needing page reload  
-🎨 Faithfully reflects the original website's CSS — no hover effects, no color changes, no shadows  
-🌍 Works on any website  
-🔐 Built using Manifest V3 for enhanced security and performance  
-🚫 No interference with site functionality or user interactions  
+- One-click toggle to enable or disable outlines without reloading the page
+- Works on any website  
+- Original Pesticide CSS, without hover effects, shadows, or changes to the page's appearance
+- Independent state for each tab
+- Built with Manifest V3 for enhanced security and performance  
+- No content scripts or unnecessary permissions
 
 ## How to use
 
-1. Install the extension from the Chrome Web Store or load it unpacked
-2. Click the Pesticide icon in your toolbar to toggle element outlines
-3. Click again to turn them off
+1. Install Pesticide from the Chrome Web Store or load it manually.
+2. Click the Pesticide icon in the browser toolbar to enable the outlines.
+3. Click it again to disable them.
 
 ## Installation
 
-### From Chrome Web Store
+###  Chrome Web Store
 
-Search for "Pesticide (without hover bar)" on the Chrome Web Store and install.
+Install [Pesticide (without hover bar)](https://chromewebstore.google.com/detail/pesticide-without-hover-b/ibaidbcedfbojihflojeekadmebnlbpb).
 
 ### Manual Installation
 
-1. Download and extract this repository
-2. Open Chrome and navigate to `chrome://extensions/`
+1. Download and extract or clone this repository.
+2. Open `chrome://extensions/` in Chrome.
 3. Enable "Developer mode" in the top right
-4. Click "Load unpacked" and select the extracted folder
+4. Click "Load unpacked" and select the extension folder
 
-## Changes in Manifest V3 version
+## Manifest V3 
 
-This version has been updated to use Manifest V3, which includes:
+This version has been updated to use Manifest V3 APIs:
 
-- Using a service worker instead of a background page
-- More secure permission model with only necessary permissions
-- Using chrome.action instead of browserAction
-- Using chrome.scripting API for content script injection
+- A service worker (background.js) handles toolbar interactions.
+- `chrome.scripting.insertCSS()` and `removeCSS()` inject and remove the stylesheet.
+- `chrome.storage.session` maintains the activation state independently for each tab.
+- `chrome.action` updates the toolbar icon and tooltip.
 
 ## Acknowledgements
 
-This extension is built upon the original Pesticide CSS created by Adam Morse (mrmrs).
+Pesticide (without hover bar) is based on the original CSS debugging stylesheet created by Adam Morse (mrmrs).
 
-This version is a fork of earlier extensions that have been maintained and developed by
-Bailey Hadden and Paul Molluzzo.
+This version builds upon earlier extensions maintained and developed by Bailey Hadden and Paul Molluzzo.
 
 ## License
 
