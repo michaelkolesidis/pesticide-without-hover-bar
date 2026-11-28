@@ -8,7 +8,7 @@
 
 When activated, Pesticide injects custom CSS into the current tab, applying colored outlines to all elements based on their type. This makes it easy to identify spacing, nesting, and potential layout issues at a glance.
 
-## ✨ Features
+## Features
 
 ✅ One-click toggle to enable or disable visual outlines without needing page reload  
 🎨 Faithfully reflects the original website's CSS — no hover effects, no color changes, no shadows  
@@ -16,13 +16,13 @@ When activated, Pesticide injects custom CSS into the current tab, applying colo
 🔐 Built using Manifest V3 for enhanced security and performance  
 🚫 No interference with site functionality or user interactions  
 
-## 🚀 How to use
+## How to use
 
 1. Install the extension from the Chrome Web Store or load it unpacked
 2. Click the Pesticide icon in your toolbar to toggle element outlines
 3. Click again to turn them off
 
-## 📥 Installation
+## Installation
 
 ### From Chrome Web Store
 
@@ -35,7 +35,7 @@ Search for "Pesticide (without hover bar)" on the Chrome Web Store and install.
 3. Enable "Developer mode" in the top right
 4. Click "Load unpacked" and select the extracted folder
 
-## 🔄 Changes in Manifest V3 version
+## Changes in Manifest V3 version
 
 This version has been updated to use Manifest V3, which includes:
 
@@ -44,14 +44,14 @@ This version has been updated to use Manifest V3, which includes:
 - Using chrome.action instead of browserAction
 - Using chrome.scripting API for content script injection
 
-## 🙏 Acknowledgements
+## Acknowledgements
 
 This extension is built upon the original Pesticide CSS created by Adam Morse (mrmrs).
 
 This version is a fork of earlier extensions that have been maintained and developed by
 Bailey Hadden and Paul Molluzzo.
 
-## 📜 License
+## License
 
 <a href="https://www.gnu.org/licenses/agpl-3.0.html"><img src="./images/agplv3.svg" height="80px" /></a>
 
