@@ -1,7 +1,7 @@
 {
   "manifest_version": 3,
   "name": "Pesticide (without hover bar)",
-  "version": "3.1.0",
+  "version": "3.2.0",
   "description": "A CSS debugging tool that outlines all page elements to help identify and fix layout issues.",
   "icons": {
     "16": "icon_16.png",
