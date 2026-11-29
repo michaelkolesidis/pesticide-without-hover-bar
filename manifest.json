@@ -3,25 +3,20 @@
   "name": "Pesticide (without hover bar)",
   "version": "3.1.0",
   "description": "A CSS debugging tool that outlines all page elements to help identify and fix layout issues.",
-
   "icons": {
     "16": "icon_16.png",
     "48": "icon_48.png",
     "128": "icon_128.png"
   },
-
   "action": {
     "default_icon": {
-      "16": "icon_16.png",
-      "48": "icon_48.png",
-      "128": "icon_128.png"
+      "16": "images/toolbar-chrome.png",
+      "32": "images/toolbar-chrome@2x.png"
     },
-    "default_title": "Toggle Pesticide"
+    "default_title": "Enable Pesticide"
   },
-
   "background": {
     "service_worker": "background.js"
   },
-
   "permissions": ["activeTab", "scripting", "storage"]
 }
